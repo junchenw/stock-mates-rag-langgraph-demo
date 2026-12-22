@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="574" viewBox="0 0 331.2 475.2" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="t d">
+ <title id="t">Key items: in the pool, cited, stated</title>
+ <desc id="d">bench-v1.3, 24 reports, development set, key item-runs. Text, 776: in the evidence pool 492, cited 427, stated 428, of which 37 stated outside the pool. Figures, 172: in the pool 61, cited 22, stated 62, of which 26 outside the pool. Stated is the recall judge&#x27;s verdict and can exceed cited; the chart does not say why.</desc>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 475.2 
+L 331.2 475.2 
+L 331.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.56 204.336 
+L 314.64 204.336 
+L 314.64 47.52 
+L 16.56 47.52 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 16.56 100.965453 
+L 205.548866 100.965453 
+L 205.548866 90.084343 
+L 16.56 90.084343 
+z
+" clip-path="url(#p990ed385c1)" style="fill: #9a6700"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 16.56 132.968718 
+L 180.580825 132.968718 
+L 180.580825 122.087608 
+L 16.56 122.087608 
+z
+" clip-path="url(#p990ed385c1)" style="fill: #0969da"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 16.56 164.971984 
+L 180.964948 164.971984 
+L 180.964948 154.090873 
+L 16.56 154.090873 
+z
+" clip-path="url(#p990ed385c1)" style="fill: #1a7f37"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 16.56 196.975249 
+L 30.772577 196.975249 
+L 30.772577 186.094139 
+L 16.56 186.094139 
+z
+" clip-path="url(#p990ed385c1)" style="fill: #bc4c00"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="61.577471" transform="rotate(-0 16.56 61.577471)">Text items: 776 key item-runs</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="84.202836" transform="rotate(-0 16.56 84.202836)">492  in the evidence pool</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="116.206102" transform="rotate(-0 16.56 116.206102)">427  cited in the report</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="148.209367" transform="rotate(-0 16.56 148.209367)">428  stated, by the recall judge</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="180.212632" transform="rotate(-0 16.56 180.212632)">37  stated, outside the pool</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 16.56 370.656 
+L 314.64 370.656 
+L 314.64 213.84 
+L 16.56 213.84 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 16.56 267.285453 
+L 122.274419 267.285453 
+L 122.274419 256.404343 
+L 16.56 256.404343 
+z
+" clip-path="url(#p349f539805)" style="fill: #9a6700"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 16.56 299.288718 
+L 54.686512 299.288718 
+L 54.686512 288.407608 
+L 16.56 288.407608 
+z
+" clip-path="url(#p349f539805)" style="fill: #0969da"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 16.56 331.291984 
+L 124.007442 331.291984 
+L 124.007442 320.410873 
+L 16.56 320.410873 
+z
+" clip-path="url(#p349f539805)" style="fill: #1a7f37"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 16.56 363.295249 
+L 61.618605 363.295249 
+L 61.618605 352.414139 
+L 16.56 352.414139 
+z
+" clip-path="url(#p349f539805)" style="fill: #bc4c00"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="227.897471" transform="rotate(-0 16.56 227.897471)">Figure items: 172 key item-runs</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="250.522836" transform="rotate(-0 16.56 250.522836)">61  in the evidence pool</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="282.526102" transform="rotate(-0 16.56 282.526102)">22  cited in the report</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="314.529367" transform="rotate(-0 16.56 314.529367)">62  stated, by the recall judge</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="346.532632" transform="rotate(-0 16.56 346.532632)">26  stated, outside the pool</text>
+   </g>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 13px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="13.248" y="23.04" transform="rotate(-0 13.248 23.04)">Key items: in the pool, cited, stated</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 437.525625)">bench-v1.3, 24 reports, development set. Text and</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 451.002969)">figures are drawn apart. Stated can exceed cited:</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 464.480312)">it is the recall judge's verdict. A count, not a cause.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p990ed385c1">
+   <rect x="16.56" y="47.52" width="298.08" height="156.816"/>
+  </clipPath>
+  <clipPath id="p349f539805">
+   <rect x="16.56" y="213.84" width="298.08" height="156.816"/>
+  </clipPath>
+ </defs>
+</svg>

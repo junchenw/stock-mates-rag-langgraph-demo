@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1382" viewBox="0 0 480 1382" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title id="t">How Stock Mates works</title>
+<desc id="d">Five stages. 1, data preparation, in code: SEC EDGAR 10-K and 10-Q filings become company context and a filing inventory, text indexes and embeddings, and structured XBRL facts. 2, context-aware research planning: an LLM research planner reads the company context, which is planning information and never evidence, and sets company-specific questions and the passages and metrics to find, before any retrieval. 3, evidence retrieval and preparation, in code: hybrid retrieval (BM25 and dense search fused by reciprocal rank fusion) and financial calculations (growth, margins, cash flow) form a shared evidence pool. Filing passages reach both report-generation LLM stages, derived figures reach the writer, not the structure planner, and reported figures are printed by code. 4, evidence-grounded report generation: the LLM structure planner reads the pool and organises the report structure; the LLM report writer follows that structure, reads the same pool directly and writes claims citing passages and figures. 5, validation and publication, in code: number, citation and structure checks, a sentence that breaks a rule withheld, at most one repair of a failing draft, then the report is composed and sealed, an optional LLM analysis is checked, and the receipt is replayed and published; it replays offline. A draft still failing after the repair refuses the run and nothing is shown. LangGraph runs the stages in a fixed order and checkpoints each step.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9198a1"/></marker></defs>
+<rect x="0.5" y="0.5" width="479" height="1381" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<text x="12" y="34" font-size="20" fill="#e6edf3" font-weight="600">How Stock Mates works</text>
+<rect x="12" y="52" width="456" height="186" rx="10" fill="none" stroke="#3d444d" stroke-width="1"/>
+<text x="26" y="78" font-size="16" fill="#e6edf3" font-weight="600">1 · Data preparation</text>
+<rect x="26" y="92" width="428" height="36" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="40" y="116" font-size="16" fill="#e6edf3">SEC EDGAR: 10-K and 10-Q filings</text>
+<path d="M240,128 L240,148" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="26" y="150" width="428" height="80" rx="8" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="40" y="174" font-size="16" fill="#e6edf3">company context and filing inventory</text>
+<text x="40" y="196" font-size="16" fill="#e6edf3">text extraction, indexes, embeddings</text>
+<text x="40" y="218" font-size="16" fill="#e6edf3">structured XBRL facts and periods</text>
+<path d="M240,238 L240,258" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="12" y="260" width="456" height="150" rx="10" fill="none" stroke="#3d444d" stroke-width="1"/>
+<text x="26" y="286" font-size="16" fill="#e6edf3" font-weight="600">2 · Context-aware research planning</text>
+<rect x="26" y="300" width="428" height="102" rx="8" fill="#2e1a0b" stroke="#f0883e" stroke-width="1.5"/>
+<text x="40" y="324" font-size="16" fill="#e6edf3" font-weight="600">LLM research planner</text>
+<text x="40" y="346" font-size="16" fill="#9198a1">reads company context, not evidence</text>
+<text x="40" y="368" font-size="16" fill="#9198a1">sets company-specific questions</text>
+<text x="40" y="390" font-size="16" fill="#9198a1">names passage and metric needs</text>
+<path d="M240,410 L240,430" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="12" y="432" width="456" height="274" rx="10" fill="none" stroke="#3d444d" stroke-width="1"/>
+<text x="26" y="458" font-size="16" fill="#e6edf3" font-weight="600">3 · Evidence retrieval and preparation</text>
+<rect x="26" y="472" width="202" height="102" rx="8" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="40" y="496" font-size="16" fill="#e6edf3" font-weight="600">Hybrid retrieval</text>
+<text x="40" y="518" font-size="16" fill="#9198a1">BM25 + dense</text>
+<text x="40" y="540" font-size="16" fill="#9198a1">fused by RRF</text>
+<path d="M127,574 L127,594" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="252" y="472" width="202" height="102" rx="8" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="266" y="496" font-size="16" fill="#e6edf3" font-weight="600">Financial data</text>
+<text x="266" y="518" font-size="16" fill="#9198a1">calculated in code:</text>
+<text x="266" y="540" font-size="16" fill="#9198a1">growth, margins,</text>
+<text x="266" y="562" font-size="16" fill="#9198a1">cash flow</text>
+<path d="M353,574 L353,594" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="26" y="596" width="428" height="102" rx="8" fill="#0f2a1a" stroke="#3fb950" stroke-width="1.5"/>
+<text x="40" y="620" font-size="16" fill="#e6edf3" font-weight="600">Shared evidence pool</text>
+<text x="40" y="642" font-size="16" fill="#9198a1">passages P#: both generation stages</text>
+<text x="40" y="664" font-size="16" fill="#9198a1">derived figures F#: writer, not the planner</text>
+<text x="40" y="686" font-size="16" fill="#9198a1">reported figures: printed by code</text>
+<path d="M157,698 L157,726" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M432,698 L432,926" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="12" y="728" width="456" height="288" rx="10" fill="none" stroke="#3d444d" stroke-width="1"/>
+<text x="26" y="754" font-size="16" fill="#e6edf3" font-weight="600">4 · Evidence-grounded report generation</text>
+<rect x="26" y="768" width="262" height="80" rx="8" fill="#2e1a0b" stroke="#f0883e" stroke-width="1.5"/>
+<text x="40" y="792" font-size="16" fill="#e6edf3" font-weight="600">LLM structure planner</text>
+<text x="40" y="814" font-size="16" fill="#9198a1">organises sections around</text>
+<text x="40" y="836" font-size="16" fill="#9198a1">the evidence; maps needs</text>
+<text x="420" y="808" font-size="16" fill="#9198a1" text-anchor="end">reads the pool</text>
+<text x="420" y="830" font-size="16" fill="#9198a1" text-anchor="end">directly</text>
+<path d="M157,848 L157,868" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="56" y="870" width="202" height="36" rx="18" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="157" y="894" font-size="16" fill="#e6edf3" text-anchor="middle">report structure</text>
+<path d="M157,906 L157,926" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="26" y="928" width="428" height="80" rx="8" fill="#2e1a0b" stroke="#f0883e" stroke-width="1.5"/>
+<text x="40" y="952" font-size="16" fill="#e6edf3" font-weight="600">LLM report writer</text>
+<text x="40" y="974" font-size="16" fill="#9198a1">follows the report structure</text>
+<text x="40" y="996" font-size="16" fill="#9198a1">writes claims citing P# and F#</text>
+<path d="M240,1008 L240,1036" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="12" y="1038" width="456" height="274" rx="10" fill="none" stroke="#3d444d" stroke-width="1"/>
+<text x="26" y="1064" font-size="16" fill="#e6edf3" font-weight="600">5 · Validation and publication</text>
+<rect x="26" y="1078" width="428" height="124" rx="8" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="40" y="1102" font-size="16" fill="#e6edf3">number, citation and structure checks</text>
+<text x="40" y="1124" font-size="16" fill="#e6edf3">withhold a sentence that breaks a rule</text>
+<text x="40" y="1146" font-size="16" fill="#e6edf3">at most one repair of a failing draft</text>
+<text x="40" y="1168" font-size="16" fill="#e6edf3">compose and seal; optional LLM analysis</text>
+<text x="40" y="1190" font-size="16" fill="#e6edf3">replay the receipt, then publish</text>
+<path d="M127,1202 L127,1222" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="26" y="1224" width="202" height="80" rx="8" fill="#2b2111" stroke="#d29922" stroke-width="1.5"/>
+<text x="40" y="1248" font-size="16" fill="#e6edf3">fails after repair:</text>
+<text x="40" y="1270" font-size="16" fill="#e6edf3">run refused,</text>
+<text x="40" y="1292" font-size="16" fill="#e6edf3">nothing shown</text>
+<path d="M353,1202 L353,1222" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="252" y="1224" width="202" height="80" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="266" y="1248" font-size="16" fill="#e6edf3">passes: a sealed</text>
+<text x="266" y="1270" font-size="16" fill="#e6edf3">receipt that</text>
+<text x="266" y="1292" font-size="16" fill="#e6edf3">replays offline</text>
+<rect x="12" y="1327" width="14" height="14" rx="3" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="34" y="1339" font-size="16" fill="#9198a1">code</text>
+<rect x="81" y="1327" width="14" height="14" rx="3" fill="#2e1a0b" stroke="#f0883e" stroke-width="1.5"/>
+<text x="103" y="1339" font-size="16" fill="#9198a1">LLM</text>
+<rect x="141" y="1327" width="14" height="14" rx="3" fill="#0f2a1a" stroke="#3fb950" stroke-width="1.5"/>
+<text x="163" y="1339" font-size="16" fill="#9198a1">shared evidence</text>
+<rect x="12" y="1353" width="14" height="14" rx="3" fill="#2b2111" stroke="#d29922" stroke-width="1.5"/>
+<text x="34" y="1365" font-size="16" fill="#9198a1">refusal</text>
+<rect x="108" y="1353" width="14" height="14" rx="3" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="130" y="1365" font-size="16" fill="#9198a1">input or output</text>
+</svg>

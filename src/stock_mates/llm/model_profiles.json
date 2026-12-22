@@ -1,0 +1,179 @@
+{
+  "profiles": [
+    {
+      "allowed_efforts": [
+        "low",
+        "medium",
+        "high",
+        "max"
+      ],
+      "backend_policy": "report-llm-backend.anthropic.v1",
+      "capacity": {
+        "counter": "utf8-byte-upper-bound.v1",
+        "max_input": 872000,
+        "max_output": 128000,
+        "metadata_identity": "anthropic-model-capacity.claude-haiku-5-5.2026-11-07.v1",
+        "provider": "anthropic",
+        "source": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+        "total_context": 1000000,
+        "verified_on": "2026-11-07"
+      },
+      "framing_tokens": 4864,
+      "id": "claude-haiku-5-5",
+      "planner": {
+        "completion_caps": {
+          "research": 8192,
+          "structure": 32768
+        },
+        "reply_limit_bytes": 32768,
+        "view_token_budget": 48000,
+        "view_tokens_per_byte": "0.50"
+      },
+      "pool_token_budget": 74000,
+      "price_step_input_tokens": 100000,
+      "prompt_cache_ttl": "5m",
+      "report_call_cost_ceiling_micro_usd": 814560,
+      "report_metadata": {
+        "cache_read_usd_per_million": "0.01",
+        "cache_write_usd_per_million": "0.125",
+        "context_tokens": 1000000,
+        "input_usd_per_million": "0.10",
+        "long_input_multiplier": "5",
+        "long_input_threshold": 100000,
+        "long_output_multiplier": "5",
+        "max_output_tokens": 128000,
+        "observed_date": "2026-11-07",
+        "output_usd_per_million": "0.50",
+        "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+        "tiers": [
+          "standard"
+        ]
+      },
+      "request_overhead_tokens": 24000,
+      "service_tier": "standard",
+      "stage_efforts": {
+        "planner": "medium",
+        "writer": "medium"
+      },
+      "tariff": {
+        "tiers": [
+          {
+            "cache_read_micro_usd_per_million": 10000,
+            "input_micro_usd_per_million": 125000,
+            "max_prompt_tokens": 100000,
+            "output_micro_usd_per_million": 500000,
+            "uncached_input_micro_usd_per_million": 100000
+          },
+          {
+            "cache_read_micro_usd_per_million": 50000,
+            "input_micro_usd_per_million": 625000,
+            "max_prompt_tokens": null,
+            "output_micro_usd_per_million": 2500000,
+            "uncached_input_micro_usd_per_million": 500000
+          }
+        ]
+      },
+      "answer_tokens_per_byte_ceiling": "0.37",
+      "tokens_per_byte_ceiling": "0.36",
+      "writer_completion_cap": 128000,
+      "writer_timeout_seconds": 900
+    },
+    {
+      "capacity": {
+        "counter": null,
+        "max_input": null,
+        "max_output": 128000,
+        "metadata_identity": "openai-model-capacity.gpt-5.6-luna.2026-10-06.v1",
+        "provider": "openai",
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.6-luna",
+        "total_context": 1050000,
+        "verified_on": "2026-10-06"
+      },
+      "id": "gpt-5.6-luna"
+    },
+    {
+      "allowed_efforts": [
+        "none",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "backend_policy": "report-llm-backend.openai.v1",
+      "capacity": {
+        "counter": "utf8-byte-upper-bound.v1",
+        "max_input": 922000,
+        "max_output": 128000,
+        "metadata_identity": "openai-model-capacity.gpt-6-luna.2026-10-18.v1",
+        "provider": "openai",
+        "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+        "total_context": 1050000,
+        "verified_on": "2026-10-18"
+      },
+      "framing_tokens": 128,
+      "id": "gpt-6-luna",
+      "litellm_forwarded_efforts": [
+        "low",
+        "medium"
+      ],
+      "planner": {
+        "completion_caps": {
+          "research": 8192,
+          "structure": 32768
+        },
+        "reply_limit_bytes": 32768,
+        "view_token_budget": 36000,
+        "view_tokens_per_byte": "0.26"
+      },
+      "pool_token_budget": 246000,
+      "price_step_input_tokens": 272000,
+      "report_call_cost_ceiling_micro_usd": 221216,
+      "report_metadata": {
+        "cache_read_usd_per_million": "0.01",
+        "cache_write_usd_per_million": "0.125",
+        "context_tokens": 1050000,
+        "input_usd_per_million": "0.10",
+        "long_input_multiplier": "2",
+        "long_input_threshold": 272000,
+        "long_output_multiplier": "1.5",
+        "max_output_tokens": 128000,
+        "observed_date": "2026-10-22",
+        "output_usd_per_million": "0.50",
+        "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+        "tiers": [
+          "default"
+        ]
+      },
+      "request_overhead_tokens": 20000,
+      "service_tier": "default",
+      "stage_efforts": {
+        "planner": "medium",
+        "writer": "medium"
+      },
+      "tariff": {
+        "tiers": [
+          {
+            "cache_read_micro_usd_per_million": 10000,
+            "input_micro_usd_per_million": 125000,
+            "max_prompt_tokens": 272000,
+            "output_micro_usd_per_million": 500000,
+            "uncached_input_micro_usd_per_million": 100000
+          },
+          {
+            "cache_read_micro_usd_per_million": 20000,
+            "input_micro_usd_per_million": 250000,
+            "max_prompt_tokens": null,
+            "output_micro_usd_per_million": 750000,
+            "uncached_input_micro_usd_per_million": 200000
+          }
+        ]
+      },
+      "answer_tokens_per_byte_ceiling": "0.26",
+      "tokens_per_byte_ceiling": "0.26",
+      "writer_completion_cap": 32768,
+      "writer_timeout_seconds": 180
+    }
+  ],
+  "schema": "stock-mates-model-profiles.v2"
+}

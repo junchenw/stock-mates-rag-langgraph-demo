@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="370" viewBox="0 0 460.8 266.4" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="t d">
+ <title id="t">Held-out comparison: change and 90% interval</title>
+ <desc id="d">Unified minus earlier pipeline on 3 held-out companies, per plan: items stated +4.50 (90% interval +2.69 to +6.31), key passage cited +1.50 (−0.28 to +3.28, inconclusive), figure reach +3.50 (+2.93 to +4.07). All three intervals clear the −3.5 floor.</desc>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 266.4 
+L 460.8 266.4 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 138.24 178.488 
+L 442.368 178.488 
+L 442.368 45.288 
+L 138.24 45.288 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(136.102804 189.586438)">−3.5</text>
+      <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(136.920773 200.78425)">floor</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #59636e" x="218.273684" y="189.586438" transform="rotate(-0 218.273684 189.586438)">0</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #59636e" x="258.290526" y="189.586438" transform="rotate(-0 258.290526 189.586438)">+2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #59636e" x="298.307368" y="189.586438" transform="rotate(-0 298.307368 189.586438)">+4</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #59636e" x="338.324211" y="189.586438" transform="rotate(-0 338.324211 189.586438)">+6</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #59636e" x="290.304" y="213.702531" transform="rotate(-0 290.304 213.702531)">change in key items per plan, unified minus earlier</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_6">
+    <path d="M 272.096337 67.829538 
+L 344.526821 67.829538 
+" clip-path="url(#pf02879ce83)" style="fill: none; stroke: #1a7f37; stroke-width: 2.2"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 272.096337 71.518154 
+L 272.096337 64.140923 
+" clip-path="url(#pf02879ce83)" style="fill: none; stroke: #1a7f37; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 344.526821 71.518154 
+L 344.526821 64.140923 
+" clip-path="url(#pf02879ce83)" style="fill: none; stroke: #1a7f37; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <defs>
+     <path id="m2241a5bd26" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #1a7f37"/>
+    </defs>
+    <g clip-path="url(#pf02879ce83)">
+     <use xlink:href="#m2241a5bd26" x="308.311579" y="67.829538" style="fill: #1a7f37; stroke: #1a7f37"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <path d="M 212.671326 108.814154 
+L 283.901305 108.814154 
+" clip-path="url(#pf02879ce83)" style="fill: none; stroke: #9a6700; stroke-width: 2.2"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 212.671326 112.502769 
+L 212.671326 105.125538 
+" clip-path="url(#pf02879ce83)" style="fill: none; stroke: #9a6700; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 283.901305 112.502769 
+L 283.901305 105.125538 
+" clip-path="url(#pf02879ce83)" style="fill: none; stroke: #9a6700; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <defs>
+     <path id="m9861e13da7" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #9a6700"/>
+    </defs>
+    <g clip-path="url(#pf02879ce83)">
+     <use xlink:href="#m9861e13da7" x="248.286316" y="108.814154" style="fill: #9a6700; stroke: #9a6700"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 276.898358 149.798769 
+L 299.707958 149.798769 
+" clip-path="url(#pf02879ce83)" style="fill: none; stroke: #1a7f37; stroke-width: 2.2"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 276.898358 153.487385 
+L 276.898358 146.110154 
+" clip-path="url(#pf02879ce83)" style="fill: none; stroke: #1a7f37; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 299.707958 153.487385 
+L 299.707958 146.110154 
+" clip-path="url(#pf02879ce83)" style="fill: none; stroke: #1a7f37; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <g clip-path="url(#pf02879ce83)">
+     <use xlink:href="#m2241a5bd26" x="288.303158" y="149.798769" style="fill: #1a7f37; stroke: #1a7f37"/>
+    </g>
+   </g>
+   <g id="line2d_18">
+    <path d="M 218.273684 178.488 
+L 218.273684 45.288 
+" clip-path="url(#pf02879ce83)" style="fill: none; stroke: #1f2328; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 148.244211 178.488 
+L 148.244211 45.288 
+" clip-path="url(#pf02879ce83)" style="fill: none; stroke-dasharray: 4,3; stroke-dashoffset: 0; stroke: #59636e"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 138.24 178.488 
+L 442.368 178.488 
+" style="fill: none; stroke: #d1d9e0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="7.46496" y="59.932913" transform="rotate(-0 7.46496 59.932913)">R, items stated</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #59636e" x="7.46496" y="71.952361" transform="rotate(-0 7.46496 71.952361)">13.88 → 18.38 per plan</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1a7f37" x="7.46496" y="82.608361" transform="rotate(-0 7.46496 82.608361)">gain demonstrated</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="349.528926" y="64.851067" transform="rotate(-0 349.528926 64.851067)">+4.50</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1a7f37" x="349.528926" y="78.509899" transform="rotate(-0 349.528926 78.509899)">90%: +2.69 to +6.31</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="7.46496" y="100.878466" transform="rotate(-0 7.46496 100.878466)">Key passage cited</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #59636e" x="7.46496" y="112.936976" transform="rotate(-0 7.46496 112.936976)">34.38 → 35.88 per plan</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #9a6700" x="7.46496" y="123.592976" transform="rotate(-0 7.46496 123.592976)">gain inconclusive</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="288.903411" y="105.835683" transform="rotate(-0 288.903411 105.835683)">+1.50</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #9a6700" x="288.903411" y="119.494514" transform="rotate(-0 288.903411 119.494514)">90%: −0.28 to +3.28</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="7.46496" y="141.863082" transform="rotate(-0 7.46496 141.863082)">F, figure reach</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #59636e" x="7.46496" y="153.921591" transform="rotate(-0 7.46496 153.921591)">6.00 → 9.50 per plan</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1a7f37" x="7.46496" y="164.577591" transform="rotate(-0 7.46496 164.577591)">gain demonstrated</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="304.710063" y="146.820298" transform="rotate(-0 304.710063 146.820298)">+3.50</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1a7f37" x="304.710063" y="160.47913" transform="rotate(-0 304.710063 160.47913)">90%: +2.93 to +4.07</text>
+   </g>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 13px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="18.432" y="23.04" transform="rotate(-0 18.432 23.04)">Held-out comparison: change and 90% interval</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(18.432 231.629063)">3 held-out companies, 8 plans per arm, one model family; 0 of 24 failed runs in each arm.</text>
+   <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(18.432 243.758672)">Interval: change ± 1.645 standard errors (pooled run-to-run spread). A gain counts only</text>
+   <text style="font-size: 9px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(18.432 255.888281)">if the interval is above 0 and the change stays above 0 without the best company.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf02879ce83">
+   <rect x="138.24" y="45.288" width="304.128" height="133.2"/>
+  </clipPath>
+ </defs>
+</svg>

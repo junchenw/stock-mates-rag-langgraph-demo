@@ -1,0 +1,45 @@
+# Environment and secrets
+.env
+*.env
+.env.*
+!.env.example
+
+# Local databases and generated runtime output
+/data/
+logs/
+/reports/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+/web/node_modules/
+/src/stock_mates/workbench/static/
+
+# Local Git worktrees
+.worktrees/
+.claude/worktrees/
+/web/data/
+
+.DS_Store
+
+# Local Claude Code state
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Local Cursor state; the shared contract is AGENTS.md
+.cursor/

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="565" viewBox="0 0 331.2 468" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="t d">
+ <title id="t">Where key items are lost</title>
+ <desc id="d">87 development key items, in pipeline order: 9 not eligible, 4 never asked for by the planner, 16 missed by retrieval, 4 not admitted to the pool, 1 left out of the section plan, 1 picked figure with no figure line, 18 in the writer&#x27;s evidence but not stated; 34 stated. 35 of 53 misses happen before the writer. Development only.</desc>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 468 
+L 331.2 468 
+L 331.2 0 
+L 0 0 
+z
+" style="fill: #0d1117"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.56 374.4 
+L 314.64 374.4 
+L 314.64 46.8 
+L 16.56 46.8 
+z
+" style="fill: #0d1117"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 16.56 85.639175 
+L 308.795294 85.639175 
+L 308.795294 68.752577 
+L 16.56 68.752577 
+z
+" clip-path="url(#p31e5c86c8a)" style="fill: #6e7681"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 278.564057 119.412371 
+L 308.795294 119.412371 
+L 308.795294 102.525773 
+L 278.564057 102.525773 
+z
+" clip-path="url(#p31e5c86c8a)" style="fill: #d29922"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 265.127951 153.185567 
+L 278.564057 153.185567 
+L 278.564057 136.298969 
+L 265.127951 136.298969 
+z
+" clip-path="url(#p31e5c86c8a)" style="fill: #d29922"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 211.383529 186.958763 
+L 265.127951 186.958763 
+L 265.127951 170.072165 
+L 211.383529 170.072165 
+z
+" clip-path="url(#p31e5c86c8a)" style="fill: #d29922"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 197.947424 220.731959 
+L 211.383529 220.731959 
+L 211.383529 203.845361 
+L 197.947424 203.845361 
+z
+" clip-path="url(#p31e5c86c8a)" style="fill: #d29922"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 194.588398 254.505155 
+L 197.947424 254.505155 
+L 197.947424 237.618557 
+L 194.588398 237.618557 
+z
+" clip-path="url(#p31e5c86c8a)" style="fill: #d29922"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 191.229371 288.278351 
+L 194.588398 288.278351 
+L 194.588398 271.391753 
+L 191.229371 271.391753 
+z
+" clip-path="url(#p31e5c86c8a)" style="fill: #d29922"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 130.766897 322.051546 
+L 191.229371 322.051546 
+L 191.229371 305.164948 
+L 130.766897 305.164948 
+z
+" clip-path="url(#p31e5c86c8a)" style="fill: #f0883e"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 16.56 369.334021 
+L 130.766897 369.334021 
+L 130.766897 352.447423 
+L 16.56 352.447423 
+z
+" clip-path="url(#p31e5c86c8a)" style="fill: #4493f8"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #e6edf3" x="16.56" y="63.705055" transform="rotate(-0 16.56 63.705055)">87 key items in 4 development answer keys</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #d29922" x="16.56" y="99.543705" transform="rotate(-0 16.56 99.543705)">−9  not eligible</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #d29922" x="16.56" y="133.316901" transform="rotate(-0 16.56 133.316901)">−4  planner never asked</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #d29922" x="16.56" y="167.090097" transform="rotate(-0 16.56 167.090097)">−16  retrieval missed</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #d29922" x="16.56" y="200.863293" transform="rotate(-0 16.56 200.863293)">−4  not admitted to the pool</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #d29922" x="16.56" y="234.636488" transform="rotate(-0 16.56 234.636488)">−1  left out of the section plan</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #d29922" x="16.56" y="268.409684" transform="rotate(-0 16.56 268.409684)">−1  picked figure, no figure line</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #f0883e" x="16.56" y="302.18288" transform="rotate(-0 16.56 302.18288)">−18  in the writer's evidence, not stated</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #4493f8" x="16.56" y="347.438963" transform="rotate(-0 16.56 347.438963)">34 stated in the reports</text>
+   </g>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 13px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #e6edf3" x="13.248" y="23.04" transform="rotate(-0 13.248 23.04)">Where key items are lost</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #9198a1" transform="translate(13.248 416.848281)">35 of 53 misses happen before the writer sees the</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #9198a1" transform="translate(13.248 430.325625)">item; retrieval is the largest loss before the writer.</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #9198a1" transform="translate(13.248 443.802969)">Development only, deterministic test; a judge that</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #9198a1" transform="translate(13.248 457.280312)">credits paraphrase finds 47 of 87 stated.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p31e5c86c8a">
+   <rect x="16.56" y="46.8" width="298.08" height="327.6"/>
+  </clipPath>
+ </defs>
+</svg>

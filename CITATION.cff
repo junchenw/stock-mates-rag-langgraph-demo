@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Stock Mates: a CLI research assistant for SEC filings"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Junchen
+repository-code: "https://github.com/junchenw/stock-mates-rag-langgraph-demo"
+url: "https://github.com/junchenw/stock-mates-rag-langgraph-demo"
+license: Apache-2.0
+version: "3.0.0"
+keywords:
+  - retrieval-augmented generation
+  - LangGraph
+  - SEC EDGAR
+  - citations

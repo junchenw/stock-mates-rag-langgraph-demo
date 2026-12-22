@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1038" viewBox="0 0 480 1038" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title id="t">V2.1 in three themes</title>
+<desc id="d">Capability-aware harness design: 4.5 model calls per report, repairs included, a fixed 10-node graph: 4 model stages, each with at most one repair (E5, 6 reports); 0 model calls over 100K tokens, observed, not guaranteed: the pool has a byte budget from the model&#x27;s profile (E1, Set U and regression, 12 reports). Evidence-grounded reliability: 177 of 180 sampled claims supported by their citation, blind judge, no human calibration (E5); 6 of 6 receipts verify offline and open, all 6 reports on the first attempt (E5); crash and continue: 18 offline tests. Measurable efficiency: 348K tokens processed per report, fresh input 302K plus output 46K; no cache reads on the report path (E5); 51–68 s cold evidence preparation per company, download, parse, embed and index (E5, one machine, local embeddings); replayed retrieval and pool build about 4–5 s. Tokens, calls and seconds only.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9198a1"/></marker></defs>
+<rect x="0.5" y="0.5" width="479" height="1037" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<text x="20" y="36" font-size="20" fill="#e6edf3" font-weight="600">V2.1 in three themes</text>
+<text x="460" y="36" font-size="16" fill="#9198a1" text-anchor="end">measured</text>
+<text x="20" y="92" font-size="17" fill="#4493f8" font-weight="600">Capability-aware harness design</text>
+<rect x="20" y="116" width="440" height="114" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="34" y="146" font-size="24" fill="#3fb950" font-weight="700">4.5</text>
+<text x="34" y="170" font-size="16" fill="#e6edf3" font-weight="600">model calls per report, repairs included</text>
+<text x="34" y="194" font-size="16" fill="#9198a1">a fixed 10-node graph: 4 model stages, each</text>
+<text x="34" y="216" font-size="16" fill="#9198a1">with at most one repair (E5, 6 reports)</text>
+<rect x="20" y="242" width="440" height="136" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="34" y="272" font-size="24" fill="#3fb950" font-weight="700">0</text>
+<text x="34" y="296" font-size="16" fill="#e6edf3" font-weight="600">model calls over 100K tokens</text>
+<text x="34" y="320" font-size="16" fill="#9198a1">observed, not guaranteed: the pool has a byte</text>
+<text x="34" y="342" font-size="16" fill="#9198a1">budget from the model&#x27;s profile (E1, Set U</text>
+<text x="34" y="364" font-size="16" fill="#9198a1">and regression, 12 reports)</text>
+<text x="20" y="412" font-size="17" fill="#4493f8" font-weight="600">Evidence-grounded reliability</text>
+<rect x="20" y="436" width="440" height="92" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="34" y="466" font-size="24" fill="#3fb950" font-weight="700">177 of 180</text>
+<text x="34" y="490" font-size="16" fill="#e6edf3" font-weight="600">sampled claims supported by their citation</text>
+<text x="34" y="514" font-size="16" fill="#9198a1">blind judge, no human calibration (E5)</text>
+<rect x="20" y="540" width="440" height="114" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="34" y="570" font-size="24" fill="#3fb950" font-weight="700">6 of 6</text>
+<text x="34" y="594" font-size="16" fill="#e6edf3" font-weight="600">receipts verify offline and open</text>
+<text x="34" y="618" font-size="16" fill="#9198a1">all 6 reports on the first attempt (E5);</text>
+<text x="34" y="640" font-size="16" fill="#9198a1">crash and continue: 18 offline tests</text>
+<text x="20" y="688" font-size="17" fill="#4493f8" font-weight="600">Measurable efficiency</text>
+<rect x="20" y="712" width="440" height="114" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="34" y="742" font-size="24" fill="#3fb950" font-weight="700">348K</text>
+<text x="34" y="766" font-size="16" fill="#e6edf3" font-weight="600">tokens processed per report</text>
+<text x="34" y="790" font-size="16" fill="#9198a1">fresh input 302K plus output 46K; no cache</text>
+<text x="34" y="812" font-size="16" fill="#9198a1">reads on the report path (E5)</text>
+<rect x="20" y="838" width="440" height="136" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="34" y="868" font-size="24" fill="#3fb950" font-weight="700">51–68 s</text>
+<text x="34" y="892" font-size="16" fill="#e6edf3" font-weight="600">cold evidence preparation per company</text>
+<text x="34" y="916" font-size="16" fill="#9198a1">download, parse, embed and index (E5, one</text>
+<text x="34" y="938" font-size="16" fill="#9198a1">machine, local embeddings); replayed</text>
+<text x="34" y="960" font-size="16" fill="#9198a1">retrieval and pool build about 4–5 s</text>
+<text x="20" y="1016" font-size="16" fill="#9198a1">Tokens, calls and seconds; no comparison here.</text>
+</svg>

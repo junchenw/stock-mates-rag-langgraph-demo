@@ -1,0 +1,1 @@
+"""Persisted manual research watchlist."""

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="690" viewBox="0 0 400 690" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title id="t">Two retrieval paths</title>
+<desc id="d">Both paths search the same prepared filings: chunks indexed in SQLite FTS5 for BM25 and in LanceDB for vectors. stockmates retrieve runs one question: one BM25 query over every substantive question word, one query embedding, fused by reciprocal rank fusion with k = 60, top 10, each arm&#x27;s rank shown, no chat-model call. The report graph&#x27;s retrieve node runs the planner&#x27;s 6 to 13 topics with the original keyword query variants and dense ranking, fused the same way, top 10 per topic, into the evidence pool. The fixed keyword arm lost evidence on broad report topics, so reports keep the original arm. stockmates ask answers from a saved report&#x27;s evidence in one chat-model call.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9198a1"/></marker></defs>
+<rect x="0.5" y="0.5" width="399" height="689" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<text x="20" y="34" font-size="18" fill="#e6edf3" font-weight="600">Two retrieval paths</text>
+<rect x="20" y="50" width="360" height="58" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="34" y="74" font-size="15" fill="#e6edf3" font-weight="600">Prepared filings (first report)</text>
+<text x="34" y="96" font-size="14" fill="#9198a1">chunks in SQLite FTS5 + LanceDB</text>
+<path d="M200,108 L200,128" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M380,79 L392,79 L392,372 L382,372" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="20" y="150" font-size="15" fill="#4493f8" font-weight="600">Question</text>
+<rect x="20" y="160" width="360" height="150" rx="8" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="34" y="184" font-size="15" fill="#e6edf3" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">stockmates retrieve</text>
+<text x="34" y="208" font-size="14" fill="#e6edf3">keyword: one BM25 query over every</text>
+<text x="34" y="228" font-size="14" fill="#e6edf3">  substantive question word (fixed)</text>
+<text x="34" y="248" font-size="14" fill="#e6edf3">dense: one query embedding</text>
+<text x="34" y="268" font-size="14" fill="#e6edf3">RRF k = 60, top 10, each arm&#x27;s rank</text>
+<text x="34" y="288" font-size="14" fill="#4493f8">no chat-model call</text>
+<text x="20" y="338" font-size="15" fill="#4493f8" font-weight="600">Report</text>
+<rect x="20" y="348" width="360" height="150" rx="8" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="34" y="372" font-size="15" fill="#e6edf3" font-weight="600">report graph: retrieve node</text>
+<text x="34" y="396" font-size="14" fill="#e6edf3">6 to 13 topics from the planner</text>
+<text x="34" y="416" font-size="14" fill="#e6edf3">keyword: original query variants (kept)</text>
+<text x="34" y="436" font-size="14" fill="#e6edf3">dense ranking per topic</text>
+<text x="34" y="456" font-size="14" fill="#e6edf3">RRF k = 60, top 10 per topic</text>
+<text x="34" y="476" font-size="14" fill="#e6edf3">then build_pool and the writer</text>
+<rect x="20" y="510" width="360" height="64" rx="8" fill="#2b2111" stroke="#d29922" stroke-width="1.5"/>
+<text x="34" y="534" font-size="14" fill="#e6edf3">Fixed arm on broad topics: 50 vs 52 of</text>
+<text x="34" y="556" font-size="14" fill="#e6edf3">87 key items in the pool, so not adopted</text>
+<rect x="20" y="586" width="360" height="64" rx="8" fill="#2e1a0b" stroke="#f0883e" stroke-width="1.5"/>
+<text x="34" y="610" font-size="15" fill="#e6edf3" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">stockmates ask</text>
+<text x="34" y="632" font-size="14" fill="#e6edf3">answers from a saved report&#x27;s evidence</text>
+<rect x="20" y="665" width="14" height="14" rx="3" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="42" y="677" font-size="13" fill="#9198a1">code</text>
+<rect x="83" y="665" width="14" height="14" rx="3" fill="#2e1a0b" stroke="#f0883e" stroke-width="1.5"/>
+<text x="105" y="677" font-size="13" fill="#9198a1">chat model</text>
+<rect x="189" y="665" width="14" height="14" rx="3" fill="#2b2111" stroke="#d29922" stroke-width="1.5"/>
+<text x="211" y="677" font-size="13" fill="#9198a1">negative result</text>
+</svg>

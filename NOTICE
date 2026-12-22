@@ -1,0 +1,16 @@
+Stock Mates
+Copyright 2026 Junchen Wang
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Source: https://github.com/junchenw/stock-mates-rag-langgraph-demo
+Author: https://github.com/junchenw
+        https://www.linkedin.com/in/junchen-wang/
+
+Under section 4(d) of the Apache License 2.0, redistributions of this work or of
+derivative works must keep this attribution notice.
+
+This product bundles the DejaVu Sans fonts (Regular, Bold and Oblique), used by the PDF
+export. Fonts are (c) Bitstream; DejaVu changes are in public domain; glyphs imported from
+Arev fonts are (c) Tavmjong Bah. Their licence is in
+src/stock_mates/workbench/cli/fonts/LICENSE.

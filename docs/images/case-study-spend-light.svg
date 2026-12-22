@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="513" viewBox="0 0 331.2 424.8" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="t d">
+ <title id="t">Haiku 5.5 spend per report</title>
+ <desc id="d">List price. Stock Mates, billed API calls: GOOGL USD 0.052, PFE USD 0.045, META USD 0.058; mean USD 0.052. Haiku 5.5 without the harness, estimated from session logs: USD 0.53, 0.45 and 0.67; mean USD 0.55. Astra&#x27;s cost is not available from its ChatGPT records (subscription), and is not zero. The Sol cross-checks, an evaluation cost, were USD 1.27 and USD 0.98.</desc>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 424.8 
+L 331.2 424.8 
+L 331.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.496 229.392 
+L 317.952 229.392 
+L 317.952 72.216 
+L 26.496 72.216 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 39.744 229.392 
+L 74.812235 229.392 
+L 74.812235 219.633013 
+L 39.744 219.633013 
+z
+" clip-path="url(#pf02a073c9e)" style="fill: #0969da"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 74.812235 229.392 
+L 109.880471 229.392 
+L 109.880471 129.925397 
+L 74.812235 129.925397 
+z
+" clip-path="url(#pf02a073c9e)" style="fill: #8250df"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 137.155765 229.392 
+L 172.224 229.392 
+L 172.224 220.946722 
+L 137.155765 220.946722 
+z
+" clip-path="url(#pf02a073c9e)" style="fill: #0969da"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 172.224 229.392 
+L 207.292235 229.392 
+L 207.292235 144.939224 
+L 172.224 144.939224 
+z
+" clip-path="url(#pf02a073c9e)" style="fill: #8250df"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 234.567529 229.392 
+L 269.635765 229.392 
+L 269.635765 218.506976 
+L 234.567529 218.506976 
+z
+" clip-path="url(#pf02a073c9e)" style="fill: #0969da"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 269.635765 229.392 
+L 304.704 229.392 
+L 304.704 103.6512 
+L 269.635765 103.6512 
+z
+" clip-path="url(#pf02a073c9e)" style="fill: #8250df"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #59636e" x="74.812235" y="240.870359" transform="rotate(-0 74.812235 240.870359)">GOOGL</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #59636e" x="172.224" y="240.870359" transform="rotate(-0 172.224 240.870359)">PFE</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #59636e" x="269.635765" y="240.870359" transform="rotate(-0 269.635765 240.870359)">META</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_9">
+    <path d="M 26.496 229.392 
+L 317.952 229.392 
+" style="fill: none; stroke: #d1d9e0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #0969da" x="57.278118" y="217.380939" transform="rotate(-0 57.278118 217.380939)">0.052</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8250df" x="92.346353" y="127.673323" transform="rotate(-0 92.346353 127.673323)">0.53</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #0969da" x="154.689882" y="218.694648" transform="rotate(-0 154.689882 218.694648)">0.045</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8250df" x="189.758118" y="142.68715" transform="rotate(-0 189.758118 142.68715)">0.45</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #0969da" x="252.101647" y="216.254901" transform="rotate(-0 252.101647 216.254901)">0.058</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8250df" x="287.169882" y="101.399126" transform="rotate(-0 287.169882 101.399126)">0.67</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_10">
+     <path d="M 29.21688 84.840996 
+L 38.71688 84.840996 
+L 38.71688 78.190996 
+L 29.21688 78.190996 
+z
+" style="fill: #0969da; stroke: #0969da; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 9.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="46.31688" y="84.840996" transform="rotate(-0 46.31688 84.840996)">Stock Mates + Haiku 5.5</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 29.21688 98.785214 
+L 38.71688 98.785214 
+L 38.71688 92.135214 
+L 29.21688 92.135214 
+z
+" style="fill: #8250df; stroke: #8250df; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 9.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="46.31688" y="98.785214" transform="rotate(-0 46.31688 98.785214)">Haiku 5.5 without the harness (estimate)</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 13px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="13.248" y="23.04" transform="rotate(-0 13.248 23.04)">Haiku 5.5 spend per report, USD</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 333.21625)">List price. Stock Mates: billed API calls, mean</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 346.693594)">USD 0.052. Without the harness: estimated from</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 360.170938)">the session logs (it ran on a subscription), mean</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 373.648281)">USD 0.55. Astra: not available</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 387.125625)">(subscription; no per-run usage exposed), not zero.</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 400.602969)">Evaluation spend is separate: the Sol cross-checks</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 414.080312)">cost USD 1.27 and USD 0.98.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf02a073c9e">
+   <rect x="26.496" y="72.216" width="291.456" height="157.176"/>
+  </clipPath>
+ </defs>
+</svg>

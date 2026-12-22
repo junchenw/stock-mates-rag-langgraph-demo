@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools==79.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-mates"
+version = "3.0.0"
+description = "Deterministic stock-research reports with typed planning and retrieval."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28",
+    "lancedb==0.38.0",
+    "langgraph==1.2.19",
+    "langgraph-checkpoint-sqlite==3.1.3",
+    "litellm>=1.83.0,<2.0,!=1.82.7,!=1.82.8",
+    "numpy>=1.26,<3",
+    "openai>=2.54,<3",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "python-dotenv>=1.0",
+    "sqlalchemy>=2.0",
+    "tiktoken==0.14.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pypdf==6.21.4",
+    "pytest>=8.0",
+    "pytest-socket>=0.8,<0.9",
+    "stock-mates[pdf]",
+]
+pdf = [
+    "reportlab==5.1.0",
+]
+workbench = [
+    "fastapi>=0.139,<1",
+    "stock-mates[pdf]",
+    "uvicorn>=0.40,<1",
+]
+
+[project.scripts]
+stockmates = "stock_mates.workbench.cli:console"
+stock-mates-embedding-repin = "stock_mates.workbench.embedding_repin_command:main"
+
+[tool.setuptools.package-data]
+"stock_mates.workbench" = ["static/**"]
+"stock_mates.workbench.cli.fonts" = ["*.ttf", "LICENSE"]
+"stock_mates.llm" = ["model_profiles.json", "embedding_profiles.json"]
+"stock_mates.research" = ["report_subject_classes.v1.json"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--disable-socket"
+
+[tool.uv]
+required-version = "==0.12.18"
+environments = ["python_full_version >= '3.11.16' and python_version == '3.11' and (sys_platform == 'darwin' or sys_platform == 'linux' or sys_platform == 'win32')"]
+constraint-dependencies = ["litellm==1.101.3", "openai==2.54.0", "httpx==0.28.1", "httpcore==1.0.9"]

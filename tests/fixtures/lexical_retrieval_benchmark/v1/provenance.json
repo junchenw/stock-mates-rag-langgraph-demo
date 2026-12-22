@@ -1,0 +1,7 @@
+{
+  "schema_version": "sealed-lexical-benchmark-provenance.v1",
+  "suite_version": "sealed-lexical-retrieval-benchmark.v1",
+  "policy_note": "Synthetic bodies only; not redistributed SEC text. Distinct from retained-sec-derivatives.v1 and SEC-EXP exploration inventory.",
+  "informed_by_structure": "P2-0057 Track B may inform HTML structure only; fixtures and judgments are independently authored.",
+  "caption_uncertainty_note": "Synthetic 10-K/10-Q caption cases validate controlled retrieval behaviour only and do not resolve real-filing caption-quality uncertainty."
+}

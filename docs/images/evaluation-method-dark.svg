@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="712" viewBox="0 0 640 712" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title id="t">How a change is evaluated</title>
+<desc id="d">Answer keys (14 keys, 308 items) and a pre-registration are frozen by hash before any run. Two pinned commits run on the same model. Deterministic code scores the sealed receipts; the #1122 held-out comparison used only this scoring. A blind judge model is a separate faithfulness evaluation (#1396). The pass rule and the measured A/A noise band give a verdict of pass, fail or inconclusive.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9198a1"/></marker></defs>
+<rect x="0.5" y="0.5" width="639" height="711" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<text x="40" y="36" font-size="18" fill="#e6edf3" font-weight="600">How a change is evaluated</text>
+<rect x="40" y="52" width="560" height="168" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="56" y="76" font-size="15" fill="#e6edf3" font-weight="600">1  Fixed before any run</text>
+<rect x="56" y="92" width="256" height="66" rx="6" fill="#0d1117" stroke="#3d444d" stroke-width="1"/>
+<text x="68" y="116" font-size="14" fill="#e6edf3" font-weight="600">Answer keys</text>
+<text x="68" y="136" font-size="13" fill="#9198a1">14 keys, 308 items</text>
+<text x="68" y="152" font-size="13" fill="#9198a1">frozen by SHA-256</text>
+<rect x="328" y="92" width="256" height="66" rx="6" fill="#0d1117" stroke="#3d444d" stroke-width="1"/>
+<text x="340" y="116" font-size="14" fill="#e6edf3" font-weight="600">Pre-registration</text>
+<text x="340" y="136" font-size="13" fill="#9198a1">sample, metrics, pass rule</text>
+<text x="340" y="152" font-size="13" fill="#9198a1">sealed by hash</text>
+<rect x="56" y="170" width="147" height="36" rx="4" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="66" y="193" font-size="13" fill="#e6edf3" font-weight="600">4 calibration</text>
+<rect x="207" y="170" width="260" height="36" rx="4" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="217" y="193" font-size="13" fill="#e6edf3" font-weight="600">7 development</text>
+<rect x="471" y="170" width="109" height="36" rx="4" fill="#2e1a0b" stroke="#f0883e" stroke-width="1.5"/>
+<text x="481" y="193" font-size="13" fill="#e6edf3" font-weight="600">3 held-out</text>
+<rect x="40" y="236" width="560" height="116" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="56" y="260" font-size="15" fill="#e6edf3" font-weight="600">2  Pinned runs</text>
+<text x="584" y="260" font-size="13" fill="#9198a1" text-anchor="end">same model, effort, embeddings</text>
+<rect x="56" y="276" width="256" height="58" rx="6" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="68" y="300" font-size="14" fill="#e6edf3" font-weight="600">Arm A: base commit</text>
+<text x="68" y="320" font-size="13" fill="#9198a1">sealed receipts</text>
+<rect x="328" y="276" width="256" height="58" rx="6" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="340" y="300" font-size="14" fill="#e6edf3" font-weight="600">Arm B: candidate commit</text>
+<text x="340" y="320" font-size="13" fill="#9198a1">sealed receipts</text>
+<path d="M184,334 L184,366" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M456,334 L456,366" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="40" y="368" width="560" height="172" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="56" y="392" font-size="15" fill="#e6edf3" font-weight="600">3  Scoring</text>
+<rect x="56" y="408" width="256" height="112" rx="6" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="68" y="432" font-size="14" fill="#e6edf3" font-weight="600">Deterministic code</text>
+<text x="68" y="454" font-size="13" fill="#9198a1">recall R, key passage cited,</text>
+<text x="68" y="472" font-size="13" fill="#9198a1">figure reach F, failed runs;</text>
+<text x="68" y="490" font-size="13" fill="#9198a1">the #1122 held-out verdict</text>
+<text x="68" y="508" font-size="13" fill="#9198a1">used this scoring only</text>
+<rect x="328" y="408" width="256" height="112" rx="6" fill="#2e1a0b" stroke="#f0883e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="340" y="432" font-size="14" fill="#e6edf3" font-weight="600">Blind judge model</text>
+<text x="340" y="454" font-size="13" fill="#9198a1">claim faithfulness sample,</text>
+<text x="340" y="472" font-size="13" fill="#9198a1">a separate evaluation (#1396);</text>
+<text x="340" y="490" font-size="13" fill="#9198a1">planted errors test the judge</text>
+<text x="340" y="508" font-size="13" fill="#9198a1">not part of #1122</text>
+<path d="M184,540 L184,560" fill="none" stroke="#9198a1" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="40" y="562" width="560" height="112" rx="8" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="56" y="586" font-size="15" fill="#e6edf3" font-weight="600">4  Verdict</text>
+<text x="56" y="610" font-size="13" fill="#e6edf3">Pass rule plus the A/A noise band: pass, fail or inconclusive.</text>
+<text x="56" y="630" font-size="13" fill="#9198a1">A gain needs the interval above 0 and must survive removing</text>
+<text x="56" y="648" font-size="13" fill="#9198a1">the best company. Held-out keys are read only as totals.</text>
+<rect x="40" y="685" width="14" height="14" rx="3" fill="#0d2240" stroke="#4493f8" stroke-width="1.5"/>
+<text x="62" y="697" font-size="13" fill="#9198a1">deterministic</text>
+<rect x="168" y="685" width="14" height="14" rx="3" fill="#2e1a0b" stroke="#f0883e" stroke-width="1.5"/>
+<text x="190" y="697" font-size="13" fill="#9198a1">model or held-out</text>
+<rect x="325" y="685" width="14" height="14" rx="3" fill="#151b23" stroke="#3d444d" stroke-width="1"/>
+<text x="347" y="697" font-size="13" fill="#9198a1">fixed inputs</text>
+</svg>

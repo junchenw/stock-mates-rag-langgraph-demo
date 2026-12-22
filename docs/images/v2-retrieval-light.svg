@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="626" viewBox="0 0 331.2 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1" role="img" aria-labelledby="t d">
+ <title id="t">Question retrieval: MRR@10 and recall@10</title>
+ <desc id="d">Development, 55 questions, MRR@10 and recall@10: keyword arm original 0.12, 14; fixed 0.48, 42; dense alone 0.54, 45; hybrid with the original arm 0.44, 43; shipped hybrid 0.58, 45. Held-out, 8 questions: original keyword arm 0.167, 2; fixed 0.450, 6; dense alone 0.516, 6; hybrid with the original arm 0.385, 5; shipped hybrid 0.625, 5.</desc>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 331.2 518.4 
+L 331.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.56 248.832 
+L 221.904 248.832 
+L 221.904 77.76 
+L 16.56 77.76 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 16.56 123.477517 
+L 41.20128 123.477517 
+L 41.20128 113.449159 
+L 16.56 113.449159 
+z
+" clip-path="url(#p5e39b80068)" style="fill: #8c959f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 16.56 152.97269 
+L 115.12512 152.97269 
+L 115.12512 142.944331 
+L 16.56 142.944331 
+z
+" clip-path="url(#p5e39b80068)" style="fill: #8c959f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 16.56 182.467862 
+L 127.44576 182.467862 
+L 127.44576 172.439503 
+L 16.56 172.439503 
+z
+" clip-path="url(#p5e39b80068)" style="fill: #8250df"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 16.56 211.963034 
+L 106.91136 211.963034 
+L 106.91136 201.934676 
+L 16.56 201.934676 
+z
+" clip-path="url(#p5e39b80068)" style="fill: #8c959f"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 16.56 241.458207 
+L 135.65952 241.458207 
+L 135.65952 231.429848 
+L 16.56 231.429848 
+z
+" clip-path="url(#p5e39b80068)" style="fill: #0969da"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="88.031137" transform="rotate(-0 16.56 88.031137)">Development questions, n = 55</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="108.834741" transform="rotate(-0 16.56 108.834741)">Keyword arm, original</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="228.06432" y="121.222713" transform="rotate(-0 228.06432 121.222713)">0.12  ·  14 of 55</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="138.329913" transform="rotate(-0 16.56 138.329913)">Keyword arm, fixed</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="228.06432" y="150.717885" transform="rotate(-0 228.06432 150.717885)">0.48  ·  42 of 55</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="167.825085" transform="rotate(-0 16.56 167.825085)">Dense alone</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="228.06432" y="180.213058" transform="rotate(-0 228.06432 180.213058)">0.54  ·  45 of 55</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="197.320258" transform="rotate(-0 16.56 197.320258)">Hybrid, original keyword arm</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="228.06432" y="209.70823" transform="rotate(-0 228.06432 209.70823)">0.44  ·  43 of 55</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="226.776368" transform="rotate(-0 16.56 226.776368)">Hybrid, fixed keyword arm (shipped)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #0969da" x="228.06432" y="239.203403" transform="rotate(-0 228.06432 239.203403)">0.58  ·  45 of 55</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 16.56 448.416 
+L 221.904 448.416 
+L 221.904 277.344 
+L 16.56 277.344 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 16.56 323.061517 
+L 50.852448 323.061517 
+L 50.852448 313.033159 
+L 16.56 313.033159 
+z
+" clip-path="url(#p943020b884)" style="fill: #8c959f"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 16.56 352.55669 
+L 108.9648 352.55669 
+L 108.9648 342.528331 
+L 16.56 342.528331 
+z
+" clip-path="url(#p943020b884)" style="fill: #8c959f"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 16.56 382.051862 
+L 122.517504 382.051862 
+L 122.517504 372.023503 
+L 16.56 372.023503 
+z
+" clip-path="url(#p943020b884)" style="fill: #8250df"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 16.56 411.547034 
+L 95.61744 411.547034 
+L 95.61744 401.518676 
+L 16.56 401.518676 
+z
+" clip-path="url(#p943020b884)" style="fill: #8c959f"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 16.56 441.042207 
+L 144.9 441.042207 
+L 144.9 431.013848 
+L 16.56 431.013848 
+z
+" clip-path="url(#p943020b884)" style="fill: #0969da"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="287.615137" transform="rotate(-0 16.56 287.615137)">Held-out questions, n = 8</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="308.418741" transform="rotate(-0 16.56 308.418741)">Keyword arm, original</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="228.06432" y="320.806713" transform="rotate(-0 228.06432 320.806713)">0.167  ·  2 of 8</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="337.913913" transform="rotate(-0 16.56 337.913913)">Keyword arm, fixed</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="228.06432" y="350.301885" transform="rotate(-0 228.06432 350.301885)">0.450  ·  6 of 8</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="367.409085" transform="rotate(-0 16.56 367.409085)">Dense alone</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="228.06432" y="379.797058" transform="rotate(-0 228.06432 379.797058)">0.516  ·  6 of 8</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="396.904258" transform="rotate(-0 16.56 396.904258)">Hybrid, original keyword arm</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="228.06432" y="409.29223" transform="rotate(-0 228.06432 409.29223)">0.385  ·  5 of 8</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="16.56" y="426.360368" transform="rotate(-0 16.56 426.360368)">Hybrid, fixed keyword arm (shipped)</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #0969da" x="228.06432" y="438.787403" transform="rotate(-0 228.06432 438.787403)">0.625  ·  5 of 8</text>
+   </g>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 13px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-anchor: start; fill: #1f2328" x="13.248" y="23.04" transform="rotate(-0 13.248 23.04)">Question retrieval: MRR@10 and recall@10</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 480.725625)">Bar: MRR@10. Right: MRR@10 · questions with a gold</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 494.202969)">passage in the top 10. Blue: shipped hybrid. With 8</text>
+   <text style="font-size: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e" transform="translate(13.248 507.680312)">held-out questions one question is 12.5 points.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5e39b80068">
+   <rect x="16.56" y="77.76" width="205.344" height="171.072"/>
+  </clipPath>
+  <clipPath id="p943020b884">
+   <rect x="16.56" y="277.344" width="205.344" height="171.072"/>
+  </clipPath>
+ </defs>
+</svg>
