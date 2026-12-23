@@ -25,38 +25,6 @@ Each report includes a verifiable evidence trail and a receipt that supports off
 **Repository scope:** This repository contains the command-line application and its tests. The Workbench web
 application, evaluation tooling and answer keys are excluded.
 
-## Sample report
-
-The sample is a research report on Rocket Lab (NASDAQ: RKLB), from its FY2025 annual report and its
-2026 quarterly SEC filings through Q3.
-
-- **[View the sample report](examples/sample-report.md)** — Read the generated report alongside its supporting
-  financial figures and cited filing passages.
-- **[Follow the evidence walkthrough](docs/evidence-walkthrough.md)** — Trace a reported figure, a calculated metric,
-  a withheld sentence and a narrative claim back to their sources.
-
-| Check | Result |
-|---|---:|
-| Reported figures matched to filing data | 35/35 |
-| Calculated figures independently recomputed | 12/12 |
-| Narrative amounts matched to cited passages | 57/57 |
-| Offline receipt replay | Passed |
-
-The report was generated on 21 December 2026 with Claude Haiku 5.5 and is presented as generated. Four known
-limitations:
-
-- The optional analysis step was not completed, so the report has no analysis paragraphs.
-- Two risk statements incorrectly identify the source quarter.
-- One sentence repeats the filing's wording that the share price exceeded the conversion price "by 130%"; the
-  contract's test is a price above 130% *of* the conversion price.
-- The evidence view labels the convertible notes alone as total long-term debt, so the calculated net cash is too high
-  by less than 0.1%.
-
-The sample's original receipt and filing files are not distributed, so its replay cannot be repeated from this
-repository. The Quickstart replays a synthetic report instead.
-
-It is a development example (a company used while building Stock Mates), not a held-out result and not a benchmark.
-Verification details: [EVALUATION section 11](docs/EVALUATION.md#11-the-sample-report-check).
 
 ## How Stock Mates works
 
@@ -238,6 +206,39 @@ One of my biggest lessons was learning when to challenge AI-generated proposals 
 I use Claude Duet and Claude Projects to coordinate development, GitHub Issues as the single source of truth for tasks and GitHub Projects as the roadmap. My workflow combines specification, implementation, fresh-context AI review and evidence-based evaluation.
 
 [How I work with AI coding assistants →](docs/ai-assisted-development.md)
+
+## Sample report
+
+The sample is a research report on Rocket Lab (NASDAQ: RKLB), from its FY2025 annual report and its
+2026 quarterly SEC filings through Q3.
+
+- **[View the sample report](examples/sample-report.md)** — Read the generated report alongside its supporting
+  financial figures and cited filing passages.
+- **[Follow the evidence walkthrough](docs/evidence-walkthrough.md)** — Trace a reported figure, a calculated metric,
+  a withheld sentence and a narrative claim back to their sources.
+
+| Check | Result |
+|---|---:|
+| Reported figures matched to filing data | 35/35 |
+| Calculated figures independently recomputed | 12/12 |
+| Narrative amounts matched to cited passages | 57/57 |
+| Offline receipt replay | Passed |
+
+The report was generated on 21 December 2026 with Claude Haiku 5.5 and is presented as generated. Four known
+limitations:
+
+- The optional analysis step was not completed, so the report has no analysis paragraphs.
+- Two risk statements incorrectly identify the source quarter.
+- One sentence repeats the filing's wording that the share price exceeded the conversion price "by 130%"; the
+  contract's test is a price above 130% *of* the conversion price.
+- The evidence view labels the convertible notes alone as total long-term debt, so the calculated net cash is too high
+  by less than 0.1%.
+
+The sample's original receipt and filing files are not distributed, so its replay cannot be repeated from this
+repository. The Quickstart replays a synthetic report instead.
+
+It is a development example (a company used while building Stock Mates), not a held-out result and not a benchmark.
+Verification details: [EVALUATION section 11](docs/EVALUATION.md#11-the-sample-report-check).
 
 ## Quickstart
 
